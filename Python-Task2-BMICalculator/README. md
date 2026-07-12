@@ -1,0 +1,29 @@
+# BMI Calculator
+
+**Oasis Infobyte SIP — Python Programming Track — Task 2 (Beginner Tier)**
+
+## Objective
+A Python command-line program that calculates a user's Body Mass Index (BMI)
+from their weight and height, and classifies the result into a standard
+health category.
+
+## Tech Stack
+- Python 3 (built-in `input()` and basic arithmetic — no external libraries)
+
+## Features
+- Prompts the user for weight (kg) and height (m)
+- Calculates BMI using the formula: `BMI = weight / (height ** 2)`
+- Classifies the result into:
+  - Underweight (< 18.5)
+  - Normal weight (18.5 – 24.9)
+  - Overweight (25 – 29.9)
+  - Obese (≥ 30)
+- Displays the BMI rounded to 2 decimal places, along with the category
+- Validates input: rejects non-numeric and negative values with a helpful
+  error message, and re-prompts the user
+- Lets the user calculate again without restarting the program
+
+## How to Run
+1. Make sure Python 3 is installed on your system.
+2. Open a terminal in this folder.
+3. Run:
